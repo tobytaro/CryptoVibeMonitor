@@ -1,0 +1,5 @@
+{
+  "name": "Crypto Vibe Monitor",
+  "description": "A behavioral finance-driven cryptocurrency market sentiment analyzer that converts market noise into a structured Vibe Index and actionable insights using Gemini AI.",
+  "requestFramePermissions": []
+}
